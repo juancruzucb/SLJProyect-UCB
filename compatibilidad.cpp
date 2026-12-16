@@ -58,7 +58,7 @@ bool cumpleFiltroEdad(int edadA, Preferencias prefA, int edadB, Preferencias pre
         return false;
     }
 }
-int buscarCompatibles(int idUsuario, Resultado lista[])
+int buscarCompatibles(int idUsuario, Resultado lista[], int &cantidadEvaluados)
 {
     Usuario usuarioActual;
     Usuario aux;
@@ -67,6 +67,7 @@ int buscarCompatibles(int idUsuario, Resultado lista[])
     bool encontrado = false;
     int edadActual = 0;
     int cantidad = 0;
+    cantidadEvaluados = 0;
     if (tienePerfil(idUsuario) == false)
     {
         cout << "Primero debes completar tu perfil." << endl;
@@ -117,9 +118,7 @@ int buscarCompatibles(int idUsuario, Resultado lista[])
         {
             if (aux.idUsuario != idUsuario && aux.eliminado == false)
             {
-                if (tienePerfil(aux.idUsuario) == true &&
-                    tienePreferencias(aux.idUsuario) == true &&
-                    tieneCuestionario(aux.idUsuario) == true)
+                if (tienePerfil(aux.idUsuario) == true && tienePreferencias(aux.idUsuario) == true && tieneCuestionario(aux.idUsuario) == true)
                 {
                     Preferencias prefAux;
                     Cuestionario cuestAux;
@@ -127,6 +126,7 @@ int buscarCompatibles(int idUsuario, Resultado lista[])
                     {
                         if (obtenerRespuestas(aux.idUsuario, cuestAux) == true)
                         {
+                            cantidadEvaluados++;
                             int edadAux = calcularEdad(aux);
                             if (cumpleFiltroEdad(edadActual, prefActual, edadAux, prefAux) == true)
                             {
@@ -152,3 +152,5 @@ int buscarCompatibles(int idUsuario, Resultado lista[])
     }
     return cantidad;
 }
+
+   
