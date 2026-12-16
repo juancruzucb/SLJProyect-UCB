@@ -1,0 +1,19 @@
+16/12/2026 3:34:46 - Registro de nuevo usuario
+16/12/2026 3:36:57 - Inicio de sesion de usuario
+16/12/2026 3:38:2 - Registro de nuevo usuario
+16/12/2026 3:40:27 - Registro de nuevo usuario
+16/12/2026 3:42:28 - Registro de nuevo usuario
+16/12/2026 11:37:16 - Registro de nuevo usuario
+16/12/2026 11:48:35 - Inicio de sesion de usuario
+16/12/2026 11:52:19 - Inicio de sesion de usuario
+16/12/2026 12:1:29 - Inicio de sesion de usuario
+16/12/2026 12:35:5 - Registro de nuevo usuario
+16/12/2026 12:37:50 - Inicio de sesion de usuario
+16/12/2026 12:37:59 - Eliminacion logica de cuenta
+16/12/2026 12:41:14 - Registro de nuevo usuario
+16/12/2026 12:41:22 - Eliminacion logica de cuenta
+16/12/2026 12:45:50 - Registro de nuevo usuario
+16/12/2026 12:46:2 - Eliminacion logica de cuenta
+16/12/2026 12:48:44 - Registro de nuevo usuario
+16/12/2026 12:49:21 - Eliminacion logica de cuenta
+16/12/2026 13:4:43 - Inicio de sesion de usuario
